@@ -1,0 +1,489 @@
+<!-- boiler plate -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Practice</title>
+    <!-- creating a logo on top of website
+     and use icon for relation(rel) -->
+    <link rel="icon" href="image.png" type="image/x-icon">
+    <!-- To connect css file in html use link tag and use rel=stylesheet -->
+     <link rel="stylesheet" href="style.css">
+     <!-- To add symbols in code use link from fontawesome cng copy and paste it-->
+
+    
+  </head>
+  <body>
+    <a href="#bottom" id="go-down">Go Down</a>
+    <!-- headings 
+     There are six headings used in HTML, <h1> is the largest among all, and <h6> is the smallest.-->
+    <h1>this is my html project</h1>
+    <h2>this is my html project</h2>
+    <h3>this is my html project</h3>
+    <h4>this is my html project</h4>
+    <h5>this is my html project</h5>
+    <h6>this is my html project</h6>
+    <!-- hr tag is used to separate something by adding a line inbetween them -->
+    <hr />
+    <!-- container
+     Container tags are the tags that contain some data such as text, image, etc. There are several container tags in HTML. -->
+    <!-- takes full column -->
+    <div>
+      <!-- The div tag or division tag is used to make blocks or divisions in the document. -->
+       THIS IS A DIV
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iusto odio
+      libero similique, quae illo quisquam sequi repudiandae at ipsum labore?
+    </div>
+    <!-- br tag is used to move something to new line,it does not continue in the same line -->
+    <br />
+    <!-- takes restricted column -->
+    <!-- The span is a container for inline content -->
+    <span>THIS IS A SPAN Lorem ipsum dolor sit amet, consectetur adipisicing elit. </span>
+    <br />
+    <h2>U can inspect and see the differences between div and span ^  </h2>
+    <!-- The p tag is used to create a paragraph in HTML -->
+    <p>
+      THIS IS A PARAGRAPH--
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita illum
+      architecto reprehenderit ullam quisquam maiores molestias quae nemo,
+      veniam placeat.
+    </p>
+    <br />
+    <!-- in pre tag we can see the given space ion website -->
+    <!-- The pre tag represents pre-formatted text -->
+    <pre>
+      Pre tag is used
+    Lorem     ipsum dolor sit, amet         consectetur adipisicing elit. Nesciunt illo amet nam eaque consequatur molestiae.
+    </pre>
+    <br />
+    <!-- this is same as <pre> tag but this does not include spaces and next line(enter) -->
+    <!-- The code tag is used to represent source codes in HTML -->
+    <code>
+      THIS IS A CODE TAG
+      imoprt python Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+      Animi voluptatum neque est accusamus voluptas amet voluptatibus ex
+      perspiciatis deserunt earum optio consequatur a fuga, suscipit vero libero
+      placeat ipsum sunt.
+    </code>
+    <!-- Text Formatting
+    Text formatting tags are used to format text or data in HTML documents. You can do certain things like creating italic, bold, and strong text to make your document look more attractive and understandable. -->
+    <hr />
+    <b> It is in bold letters </b>
+    <br />
+    <!--same -->
+    <strong> It is in bold letters </strong>
+    <br />
+    <i> It is in italic letters </i>
+    <!-- same -->
+    <br />
+    <em> It is an emphasized text </em>
+    <br />
+    <!-- this is subsccript -->
+    Water = H<sub>2</sub>O
+    <!-- this is superscript -->
+    <br />
+    Squaring Numbers S:2<sup>2</sup>=4
+    <hr />
+    <!-- lists
+       Lists
+    Lists can be either numerical, alphabetic, bullet, or other symbols. You can specify list type and list items in HTML for a clean document. -->
+    <!-- The ordered list starts with <ol> tag and each list item starts with an <li> tag -->
+    <ol>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Javascript</li>
+    </ol>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Javascript</li>
+    </ul>
+    <hr />
+    <!-- Media
+    Media is anything that is present in digital form such as image, video, audio, etc.-->
+    <!--<audio> tag
+    It is used to embed sound content in the document.  -->
+    <audio controls>
+      <source src="aaj.mp3" type="audio/mp3" />
+      Your browser does not support the audio element
+    </audio>
+    <br>
+    <!--<img> tag
+    It is used to embed or import images in a webpage.  -->
+    <img
+      src="https://www.ionos.com/digitalguide/fileadmin/DigitalGuide/Teaser/html-tagst.jpg"
+      alt="HTML logo"
+      width="500"
+    />
+    <br />
+    <!-- <video> tag
+It is used to embed videos on a webpage. -->
+    <video width="400" controls>
+      <source src="Harry.mp4" type="video/mp4" />
+      Your browser does not support the video element
+    </video>
+    <hr />
+    <!-- Table
+    A table is a collection of rows and columns. It is used to represent data in tabular form. -->
+    <table>
+      <caption>
+        Food Table
+      </caption>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th colspan="3">Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>dosa</td>
+          <td>35</td>
+        </tr>
+        <tr>
+          <td>idli</td>
+          <td>30</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <!-- &nbsp = In HTML, &nbsp; stands for "non-breaking space". It's a character entity used to create a space that will not break into a new line. -->
+          <td>&nbsp;</td>
+          <td>data</td>
+        </tr>
+      </tfoot>
+    </table>
+    <hr />
+    <!-- Links -->
+    <!-- Links are clickable text that can redirect you to some other page. -->
+    <!-- <a> tag -->
+    <!-- <a> or anchor tag defines a hyperlink. When clicked, it takes you to some other page in same tag -->
+      <h5>LINK WILL OPEN ON SAME TAB</h5>
+      <a href="https://www.google.com/">Visit Google</a>
+      <br>
+      <!-- if u want to open it in new tab then add target -->
+      <h5>LINK WILL OPEN ON DIFFERENT TAB BY USING (TARGET)</h5>
+      <a href="https://www.google.com/" target="_blank">Visit Google</a>
+      <br />
+    <hr />
+    <!--Form
+The form is used to collect the user's input, generally, the user's data is sent to the server for further processing.  -->
+    <form action="/action.php" method="post">
+      <textarea cols="20" placeholder="comments" rows="5">Comment</textarea
+      ><br />
+      <label
+        ><input name="terms" type="checkbox" value="tandc" />Accept terms</label
+      >
+      <br />
+      <input type="submit" value="Submit" />
+    </form>
+    <!-- Form Elements -->
+    <!-- We use various input types and buttons inside a form as form elements -->
+    <br />
+    <!-- text input -->
+    <input
+      type="text" name="username" placeholder="enter username"/>
+      <br /><br />
+    <!-- password input -->
+    <input type="password" name="password" placeholder="Enter password" />
+    <br /><br />
+    <!-- checkboxx tag using label tag -->
+    <label> <input type="checkbox" name="Agree" value="tandc" />Agree</label>
+    <br /><br />
+    <!-- radiobutton tag using label tag-->
+    <!-- use separate label tag for male and female -->
+    <label> <input type="radio" name="Gender" value="Male" />Male</label>
+    <br />
+    <label> <input type="radio" name="Gender" value="female" />Female </label>
+    <br />
+    <!-- submit button -->
+    <input type="submit" value="Submit" />
+    <br /><br />
+    <!-- using select tag -->
+    <!-- Select (Dropdown) List -->
+    <select name="country" id="place">
+      <option value="INDIA">INDIA</option>
+      <option value="USA">USA</option></select
+    ><br /><br />
+    <!-- text area -->
+    <textarea
+      name="Text" id="" rows="15" cols="30" placeholder="Enter text here">
+    </textarea>
+      <br /><br />
+    <!-- file input -->
+    <input type="file" name="fileupload" />
+    <br /><br />
+    <!-- range input -->
+    <input type="range" name="volume" min="0" max="100" />
+    <br /><br />
+    <!-- number input -->
+    <input
+      type="number"
+      name="quantity"
+      min="0"
+      max="10"
+      placeholder="enter number"
+    />
+    <br /><br />
+    <!-- email input -->
+    <input type="email" name="email" placeholder="enter your email" />
+
+    <br /><br />
+    <!-- search input -->
+    <input type="search" name="query" placeholder="Search" />
+    <br /><br />
+    <!-- URL input -->
+    <input type="url" name="website" placeholder="Enter the URL" />
+    <br /><br />
+    <!-- date input-->
+    <input type="date" name="birthday" />
+    <br />
+    <hr />
+
+    <!-- Characters & Symbols
+    Some symbols are not directly present on the keyboard, but there are some ways to use them in HTML documents. We can display them either by entity name, decimal, or hexadecimal value. -->
+    <!-- cpoyright saymbol -->
+    &copy;
+    <br />
+    <!-- less than -->
+    &lt;
+    <br />
+    <!-- greater than  -->
+    &gt;
+    <br />
+    <!-- ampersand -->
+    &amp;
+    <br />
+    <!-- dollar -->
+    &dollar;
+    <br />
+    <!-- random text -->
+    this is a random text which has no tags in it
+    <br />
+    <hr />
+    <!-- semantic tags
+          semantic elements are those that convey their meaning and purposes clearly through their name alone -->
+    <!-- section tag
+           it defines a section tag in the documnet -->
+    <section>
+      this is section Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+      Laboriosam, neque iure fugit eligendi nam quia.
+    </section>
+    <br /><br />
+    <!-- article tag
+            it represents self contained content-->
+    <article>
+      this is article Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+      Blanditiis corporis inventore accusantium iusto repellendus?
+    </article>
+    <!-- aside tag
+               it is used to place content in the sidebar -->
+    <aside>this is aside tag</aside>
+    <br /><br />
+    <hr />
+    <!-- meta tags
+     Meta tags define metadata about the document, such as author, description, and keywords-->
+    <meta name="description" content="This is a description of the page" />
+    <meta name="keywords" content="HTML, CSS, JavaScript" />
+    <meta name="author" content="Author Name" />
+    <br /><br />
+    <!-- CSS intergration -->
+    <style>
+      /* body { background-color: lightblue; } */
+    </style>
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    
+    <!-- accessibility
+       Make your webpage accessible to all users with these best practices.-->
+    <img src="audi r8.jpg" align="center" border="20" alt="Audi r8"  width="300"/><br />
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="Name" placeholder="enter your name" />
+    <br><br>
+    <label for="car">car:</label>
+    <input type="text" id="car" name="car" placeholder="enter your car" /><br><br>
+    <label for="car year">car year:</label>
+    <input type="text" id="car year" name="car year" placeholder="enter your car year" />
+    <br><br>
+    <label for="Price">Price:</label>
+    <input type="text" id="Price" name="Price" placeholder="enter the Price" />
+    <br />
+    <!--Responsive Design
+Design your webpage to adapt to different screen sizes using CSS media queries.  -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      @media (max-width: 600px) {
+        body {
+          font-size: 18px;
+        }
+      }
+    </style>
+    <br /><br />
+    <!--JavaScript Integration
+Embed JavaScript directly or link to an external file for added functionality -->
+    <!-- <script>
+      alert("This is only html website");
+    </script> -->
+    <script src="script.js"></script> 
+    <hr />
+    <hr />
+    <!-- <strike> … </strike>
+Another old tag, this is used to draw a line at
+the center of the text, so as to make it appear
+unimportant or no longer useful.-->
+    <strike
+      >Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consequatur
+      obcaecati facere nisi!</strike
+    >
+    <br />
+    <!--<cite> … </cite>
+Tag for citing author of a quote. -->
+    <cite>
+      Rahul Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet,
+      aperiam inventore veniam et dolor ad. Pariatur sit quae non? Ex, autem
+      quaerat. Doloribus.
+    </cite>
+    <br />
+    <!-- <del> … </del>
+Pre-formatted, ‘monospace’ text laid out with
+whitespace inside the element intact. -->
+    <del>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugiat
+      reiciendis repudiandae Rahul
+    </del>
+    <br />
+    <!-- <ins> … </ins>
+Denotes text that has been inserted into
+the webpage -->
+    <ins> this id is banned </ins>
+    <br />
+    <!-- <blockquote> … </blockquote>
+Quotes often go into this tag. Is used in tandem with
+the <cite> tag. -->
+    <blockquote>
+      Anyone who has never made a mistake has never tried anything new.<cite
+        >- Albert Einstein</cite
+      >
+    </blockquote>
+    <br />
+    <!-- <abbr> … </abbr>
+Denotes abbreviations, along with the full forms ONLY IN PARAGRAPH-->
+    <p>
+      <abbr title="my html project">mhp</abbr>
+    </p>
+    <!-- <dfn> … </dfn>
+Tag dedicated for definitions -->
+    <dfn>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente earum
+      explicabo voluptatum.
+    </dfn>
+    <br />
+    <a href=”mailto:”> elonmusk@gmail.com </a>
+    Tag dedicated to sending emails
+    <br>
+    <a href=”tel://###-###”>XXX-XX-XX-XXX</a> </a>
+    Anchor tag for mentioning contact numbers.
+    As the numbers are clickable, this can be
+    particularly beneficial for mobile users.
+    <br>
+    <!-- <a name=”name”>...</a>
+    This tag can be used to quickly navigate to
+    a different part of the webpage. -->
+    <h3>Welcome to My Webpage</h3>
+    <p>Click <a href="#section2">here</a> to jump to Section 2.</p>
+
+    <h2 id="section1">Section 1</h2>
+    <p>This is the content of Section 1.</p>
+
+    <h2 id="section2">Section 2</h2>
+    <p>This is the content of Section 2.</p>
+    <br>
+    <h3>Clickable Image Map</h3>
+    <!-- click is not working properly on full image -->
+    <img src="https://acko-cms.ackoassets.com/Audi_R8_131dc8710b.png" alt="" usemap="#map1739808998904" height="250">
+    <map name="map1739808998904" >
+      <area shape="rect" coords="51.006237792968705,172.99375610351564,1455.6062377929686,751.5937561035155" title="audir8" alt="audir8" href="https://acko-cms.ackoassets.com/Audi_R8_131dc8710b.png" target="_blank"  ></map>
+      
+      <dl>
+        <dt>HTML</dt>
+        <dd>A standard markup language for creating web pages.</dd>
+      
+        <dt>CSS</dt>
+        <dd>A style sheet language used for describing the presentation of a document written in HTML.</dd>
+      
+        <dt>JavaScript</dt>
+        <dd>A programming language commonly used to create interactive effects within web browsers.</dd>
+      </dl>
+      <br><br>
+      <form action="/submit" method="post" enctype="multipart/form-data">
+        <input type="file" name="file">
+        <input type="submit">
+      </form>
+      <br>
+      <form action="/submit" method="post" autocomplete="on">
+        <input type="text" name="name" autocomplete="name">
+        <input type="submit">
+      </form>
+      <br>
+      <form action="/submit" method="post" novalidate>
+        <input type="text" name="name" required>
+        <input type="submit">
+      </form>
+      <br>
+      <form action="/submit" method="post">
+        <input type="file" name="file" accept="image/png, image/jpeg">
+        <input type="submit">
+      </form>
+     
+    <meta charset="UTF-8">
+    <title>Character Set Example</title>
+  
+    <p>Example with UTF-8 encoding.</p>
+  
+    <form action="/submit" method="post" target="_blank">
+      <input type="text" name="name">
+      <input type="submit">
+    </form>
+    <br>
+  
+    <form action="/submit" method="post">
+      <fieldset>
+        <legend>Personal Information</legend>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+      </fieldset>
+      <input type="submit">
+    </form>
+    
+  <br>
+  <form action="/submit" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name">
+    <input type="submit">
+  </form>
+  <br>
+  <form action="/submit" method="post">
+    <fieldset>
+      <legend>Personal Information</legend>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name">
+    </fieldset>
+    <input type="submit">
+  </form>
+  <br>
+  &#34; &quot;
+Quotation Marks - “
+&#64; &Uuml;
+@ Symbol - @
+&#149; &ouml;
+Small bullet - •
+&#153; &ucirc;
+Trademark
+symbol-TM
+<br>
+<!-- AT THE END OF THE WEBSITE -->
+<footer>
+  <a name="bottom"></a>
+  <a href="#top" id="back-to-top">Back to Top</a>
+  </body>
+</html>
